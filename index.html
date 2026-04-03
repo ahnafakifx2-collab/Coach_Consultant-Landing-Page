@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elara Voss — Executive Life Coach</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Canvas for 3D particles -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">EV</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact" class="nav-cta">Book a Call</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Executive Life & Business Coach</p>
+      <h1 class="hero-title reveal">
+        <span class="line">Unlock the</span>
+        <span class="line italic">Leader</span>
+        <span class="line">Within You</span>
+      </h1>
+      <p class="hero-sub reveal">I help ambitious executives and entrepreneurs break through invisible ceilings — building empires, not just careers.</p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn-primary">Book a Free Discovery Call</a>
+        <a href="#results" class="btn-ghost">See Client Results ↓</a>
+      </div>
+    </div>
+    <div class="hero-image reveal">
+      <div class="image-frame">
+        <div class="image-placeholder">
+          <div class="portrait-silhouette"></div>
+          <div class="img-label">[ Coach Image ]</div>
+        </div>
+        <div class="frame-decor top-left"></div>
+        <div class="frame-decor bottom-right"></div>
+      </div>
+      <div class="floating-badge badge-1 reveal-float">
+        <span class="badge-num">500+</span>
+        <span class="badge-text">Lives Transformed</span>
+      </div>
+      <div class="floating-badge badge-2 reveal-float">
+        <span class="badge-num">12yr</span>
+        <span class="badge-text">Experience</span>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- LOGOS / FEATURES IN -->
+  <section class="logos-bar reveal">
+    <p class="logos-label">Featured In</p>
+    <div class="logos-track">
+      <span>Forbes</span>
+      <span class="dot">·</span>
+      <span>Harvard Business Review</span>
+      <span class="dot">·</span>
+      <span>Fast Company</span>
+      <span class="dot">·</span>
+      <span>Inc. Magazine</span>
+      <span class="dot">·</span>
+      <span>Entrepreneur</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="about-left reveal-left">
+      <div class="about-tag">About Elara</div>
+      <h2 class="section-title">I've sat in your seat.<br/><em>I know the weight.</em></h2>
+      <p class="body-text">After 15 years as a Fortune 500 executive and a breakdown that became my breakthrough, I rebuilt — not just my career, but my entire relationship with success, purpose, and power.</p>
+      <p class="body-text">Now I guide high-achievers through the same transformation: from burnout and stagnation to clarity, confidence, and extraordinary results.</p>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num">97%</span>
+          <span class="stat-label">Client Success Rate</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">3x</span>
+          <span class="stat-label">Avg. Revenue Growth</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">18mo</span>
+          <span class="stat-label">Avg. Transformation Time</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-right reveal-right">
+      <div class="about-image-wrap">
+        <div class="about-img-block"><div class="img-label">[ Your Image ]</div></div>
+        <div class="about-quote-card">
+          <p>"The work is not about fixing what's broken.<br/>It's about revealing what's already whole."</p>
+          <span>— Elara Voss</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="section-header reveal">
+      <div class="about-tag">What I Offer</div>
+      <h2 class="section-title">Choose Your <em>Path</em></h2>
+      <p class="section-sub">Every engagement is bespoke. Here's how we can work together.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal-up" data-delay="0">
+        <div class="card-number">01</div>
+        <div class="card-icon">◈</div>
+        <h3>1:1 Executive Coaching</h3>
+        <p>Deeply personalized 6-month coaching containers for leaders ready to make their defining moves.</p>
+        <ul>
+          <li>Weekly 60-min deep sessions</li>
+          <li>Between-session Voxer support</li>
+          <li>Custom strategy roadmap</li>
+          <li>Unlimited email access</li>
+        </ul>
+        <a href="#contact" class="card-link">Apply Now →</a>
+      </div>
+      <div class="service-card featured reveal-up" data-delay="150">
+        <div class="card-badge">Most Popular</div>
+        <div class="card-number">02</div>
+        <div class="card-icon">◉</div>
+        <h3>The Ascension Intensive</h3>
+        <p>A 3-day private retreat experience for executives who need a complete reset and strategic reinvention.</p>
+        <ul>
+          <li>3-day immersive retreat</li>
+          <li>Full personality & strengths audit</li>
+          <li>Life & business architecture</li>
+          <li>30-day post-retreat support</li>
+        </ul>
+        <a href="#contact" class="card-link">Learn More →</a>
+      </div>
+      <div class="service-card reveal-up" data-delay="300">
+        <div class="card-number">03</div>
+        <div class="card-icon">◇</div>
+        <h3>Group Mastermind</h3>
+        <p>An intimate cohort of 8 high-performers meeting monthly to sharpen strategy and scale together.</p>
+        <ul>
+          <li>Monthly group sessions</li>
+          <li>Private community access</li>
+          <li>Peer accountability system</li>
+          <li>Annual in-person summit</li>
+        </ul>
+        <a href="#contact" class="card-link">Join Waitlist →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results section" id="results">
+    <div class="results-inner">
+      <div class="section-header reveal">
+        <div class="about-tag">Client Results</div>
+        <h2 class="section-title">Real People.<br/><em>Real Transformation.</em></h2>
+      </div>
+      <div class="results-grid">
+        <div class="result-item reveal-up" data-delay="0">
+          <span class="result-num">$2.4M</span>
+          <span class="result-desc">Revenue generated by a client in her first year post-coaching</span>
+        </div>
+        <div class="result-item reveal-up" data-delay="100">
+          <span class="result-num">C-Suite</span>
+          <span class="result-desc">Promotions landed by 3 clients within 6 months of working together</span>
+        </div>
+        <div class="result-item reveal-up" data-delay="200">
+          <span class="result-num">4 Hrs</span>
+          <span class="result-desc">Average weekly hours reclaimed through boundary & systems work</span>
+        </div>
+        <div class="result-item reveal-up" data-delay="300">
+          <span class="result-num">Zero</span>
+          <span class="result-desc">Clients who returned to burnout after completing a full program</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="section-header reveal">
+      <div class="about-tag">Their Stories</div>
+      <h2 class="section-title">Words From <em>My Clients</em></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card reveal-up" data-delay="0">
+        <div class="testi-quote">"</div>
+        <p>Working with Elara was the single highest-ROI investment I've ever made — in myself or my business. Within 4 months I had the clarity, the confidence, and the roadmap I'd been chasing for years.</p>
+        <div class="testi-author">
+          <div class="author-avatar av1"></div>
+          <div>
+            <strong>Marcus Chen</strong>
+            <span>CEO, TechScale Ventures</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card large reveal-up" data-delay="150">
+        <div class="testi-quote">"</div>
+        <p>I came in a burned-out VP. I left as the founder of my own firm. Elara doesn't just coach you — she completely rewires how you see yourself and what you believe is possible. I am living proof.</p>
+        <div class="testi-author">
+          <div class="author-avatar av2"></div>
+          <div>
+            <strong>Priya Nair</strong>
+            <span>Founder, Luminary Consulting</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal-up" data-delay="300">
+        <div class="testi-quote">"</div>
+        <p>The Ascension Intensive changed everything. Three days that redefined my next decade. Absolutely worth every penny and every vulnerable moment.</p>
+        <div class="testi-author">
+          <div class="author-avatar av3"></div>
+          <div>
+            <strong>David Okonkwo</strong>
+            <span>Partner, Meridian Group</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process section">
+    <div class="section-header reveal">
+      <div class="about-tag">How It Works</div>
+      <h2 class="section-title">The Journey <em>Begins Here</em></h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal-up" data-delay="0">
+        <div class="step-num">1</div>
+        <div class="step-line"></div>
+        <h4>Discovery Call</h4>
+        <p>A no-pressure 45-min conversation to explore your goals, challenges, and whether we're the right fit.</p>
+      </div>
+      <div class="process-step reveal-up" data-delay="150">
+        <div class="step-num">2</div>
+        <div class="step-line"></div>
+        <h4>Deep Assessment</h4>
+        <p>A comprehensive audit of your current state — career, mindset, energy, habits, and vision.</p>
+      </div>
+      <div class="process-step reveal-up" data-delay="300">
+        <div class="step-num">3</div>
+        <div class="step-line"></div>
+        <h4>Custom Roadmap</h4>
+        <p>We co-create your personalized transformation roadmap — specific, measurable, and built for you.</p>
+      </div>
+      <div class="process-step reveal-up" data-delay="450">
+        <div class="step-num">4</div>
+        <div class="step-line"></div>
+        <h4>Transform & Ascend</h4>
+        <p>We execute together. Weekly sessions, ongoing support, real accountability, measurable results.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section reveal" id="contact">
+    <div class="cta-inner">
+      <div class="cta-glow"></div>
+      <p class="hero-eyebrow">Ready to Begin?</p>
+      <h2>Your next chapter<br/><em>won't write itself.</em></h2>
+      <p class="cta-sub">Applications are open for Q3 2025. Spots are extremely limited.</p>
+      <form class="cta-form" id="ctaForm">
+        <div class="form-row">
+          <input type="text" placeholder="Your Full Name" required />
+          <input type="email" placeholder="Your Email Address" required />
+        </div>
+        <select>
+          <option value="" disabled selected>What are you most interested in?</option>
+          <option>1:1 Executive Coaching</option>
+          <option>The Ascension Intensive</option>
+          <option>Group Mastermind</option>
+          <option>Not sure yet — let's talk</option>
+        </select>
+        <textarea placeholder="What's the biggest challenge you're facing right now?" rows="4"></textarea>
+        <button type="submit" class="btn-primary">Submit Your Application</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">EV</div>
+      <p class="footer-tagline">Transforming leaders. Rewriting legacies.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Stories</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2025 Elara Voss Coaching. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script>
+    // ── CANVAS SETUP ─────────────────────────────────────────────────
+    const canvas = document.getElementById('bgCanvas');
+    const ctx = canvas.getContext('2d');
+    let mouse = { x: -999, y: -999, px: -999, py: -999 };
+    let isMoving = false, moveTimer;
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    window.addEventListener('mousemove', e => {
+      mouse.px = mouse.x; mouse.py = mouse.y;
+      mouse.x = e.clientX; mouse.y = e.clientY;
+      isMoving = true;
+      clearTimeout(moveTimer);
+      moveTimer = setTimeout(() => isMoving = false, 100);
+      // Spawn sparks on movement
+      const speed = Math.hypot(mouse.x - mouse.px, mouse.y - mouse.py);
+      const count = Math.min(Math.floor(speed * 0.4), 6);
+      for (let i = 0; i < count; i++) spawnSpark(mouse.x, mouse.y);
+    });
+
+    // ── AMBIENT BACKGROUND STARS ─────────────────────────────────────
+    class Star {
+      constructor() { this.reset(true); }
+      reset(init = false) {
+        this.x = Math.random() * canvas.width;
+        this.y = init ? Math.random() * canvas.height : -5;
+        this.size = Math.random() * 1.2 + 0.2;
+        this.speedY = Math.random() * 0.15 + 0.05;
+        this.opacity = Math.random() * 0.35 + 0.05;
+        this.twinkle = Math.random() * Math.PI * 2;
+        this.twinkleSpeed = (Math.random() * 0.02) + 0.005;
+      }
+      update() {
+        this.y += this.speedY;
+        this.twinkle += this.twinkleSpeed;
+        if (this.y > canvas.height) this.reset();
+      }
+      draw() {
+        const flicker = this.opacity + Math.sin(this.twinkle) * 0.12;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(226, 201, 154, ${Math.max(0, flicker)})`;
+        ctx.fill();
+      }
+    }
+    const stars = Array.from({ length: 120 }, () => new Star());
+
+    // ── CURSOR TRAIL SPARKS ───────────────────────────────────────────
+    let sparks = [];
+    function spawnSpark(x, y) {
+      const angle = Math.random() * Math.PI * 2;
+      const speed = Math.random() * 2.5 + 0.5;
+      sparks.push({
+        x, y,
+        vx: Math.cos(angle) * speed * 0.6 + (Math.random() - 0.5) * 1.5,
+        vy: Math.sin(angle) * speed * 0.6 - Math.random() * 2,
+        size: Math.random() * 3 + 1.5,
+        life: 1,
+        decay: Math.random() * 0.035 + 0.02,
+        gold: Math.random() > 0.3,
+      });
+    }
+
+    // ── CURSOR ORBS (smooth trail positions) ─────────────────────────
+    let trailPoints = [];
+    const TRAIL_LENGTH = 22;
+    let smoothX = mouse.x, smoothY = mouse.y;
+
+    // ── RIPPLE ON CLICK ───────────────────────────────────────────────
+    let ripples = [];
+    window.addEventListener('click', e => {
+      ripples.push({ x: e.clientX, y: e.clientY, r: 0, life: 1 });
+    });
+
+    // ── MAIN RENDER LOOP ──────────────────────────────────────────────
+    function animateCanvas() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // 1. Ambient twinkling stars
+      stars.forEach(s => { s.update(); s.draw(); });
+
+      // 2. Smooth cursor position
+      smoothX += (mouse.x - smoothX) * 0.18;
+      smoothY += (mouse.y - smoothY) * 0.18;
+      trailPoints.unshift({ x: smoothX, y: smoothY });
+      if (trailPoints.length > TRAIL_LENGTH) trailPoints.length = TRAIL_LENGTH;
+
+      // 3. Draw glowing cursor trail
+      if (trailPoints.length > 1 && mouse.x > 0) {
+        for (let i = 0; i < trailPoints.length - 1; i++) {
+          const t = 1 - i / trailPoints.length;
+          const p = trailPoints[i];
+
+          // Outer soft glow orb
+          const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, 18 * t);
+          grad.addColorStop(0, `rgba(212, 170, 100, ${0.18 * t})`);
+          grad.addColorStop(0.4, `rgba(180, 130, 60, ${0.08 * t})`);
+          grad.addColorStop(1, `rgba(180, 130, 60, 0)`);
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, 18 * t, 0, Math.PI * 2);
+          ctx.fillStyle = grad;
+          ctx.fill();
+
+          // Bright core dot
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, Math.max(0.5, 3.5 * t), 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(240, 200, 130, ${0.9 * t})`;
+          ctx.fill();
+        }
+
+        // Big glowing orb at cursor tip
+        const cx = trailPoints[0].x, cy = trailPoints[0].y;
+        const bigGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, 38);
+        bigGrad.addColorStop(0,   `rgba(255, 220, 140, 0.55)`);
+        bigGrad.addColorStop(0.3, `rgba(212, 170, 100, 0.25)`);
+        bigGrad.addColorStop(0.7, `rgba(180, 130, 60,  0.08)`);
+        bigGrad.addColorStop(1,   `rgba(180, 130, 60,  0)`);
+        ctx.beginPath();
+        ctx.arc(cx, cy, 38, 0, Math.PI * 2);
+        ctx.fillStyle = bigGrad;
+        ctx.fill();
+
+        // Bright center point
+        ctx.beginPath();
+        ctx.arc(cx, cy, 4, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 235, 170, 0.95)`;
+        ctx.fill();
+      }
+
+      // 4. Sparks
+      sparks = sparks.filter(s => s.life > 0);
+      sparks.forEach(s => {
+        s.x += s.vx;
+        s.y += s.vy;
+        s.vy += 0.06; // gravity
+        s.life -= s.decay;
+        s.vx *= 0.97;
+
+        const sparkGrad = ctx.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.size * 2.5);
+        if (s.gold) {
+          sparkGrad.addColorStop(0,   `rgba(255, 220, 120, ${s.life * 0.9})`);
+          sparkGrad.addColorStop(0.5, `rgba(212, 160, 60,  ${s.life * 0.4})`);
+          sparkGrad.addColorStop(1,   `rgba(180, 120, 0,   0)`);
+        } else {
+          sparkGrad.addColorStop(0,   `rgba(255, 248, 220, ${s.life * 0.8})`);
+          sparkGrad.addColorStop(0.5, `rgba(220, 200, 160, ${s.life * 0.3})`);
+          sparkGrad.addColorStop(1,   `rgba(200, 180, 140, 0)`);
+        }
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.size * 2.5, 0, Math.PI * 2);
+        ctx.fillStyle = sparkGrad;
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.size * 0.5, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 245, 200, ${s.life})`;
+        ctx.fill();
+      });
+
+      // 5. Click ripples
+      ripples = ripples.filter(r => r.life > 0);
+      ripples.forEach(r => {
+        r.r += 4;
+        r.life -= 0.04;
+        ctx.beginPath();
+        ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(212, 170, 100, ${r.life * 0.6})`;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(r.x, r.y, r.r * 0.5, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(255, 220, 140, ${r.life * 0.3})`;
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      });
+
+      requestAnimationFrame(animateCanvas);
+    }
+    animateCanvas();
+
+    // ── NAVBAR SCROLL ────────────────────────────────────────────────
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ── HAMBURGER ────────────────────────────────────────────────────
+    document.getElementById('hamburger').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('open');
+      this.classList.toggle('active');
+    });
+
+    // ── GSAP SCROLL ANIMATIONS ───────────────────────────────────────
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Hero stagger
+    gsap.from('.hero-eyebrow', { opacity: 0, y: 30, duration: 1, delay: 0.3 });
+    gsap.from('.hero-title .line', { opacity: 0, y: 60, stagger: 0.2, duration: 1.2, delay: 0.5, ease: 'power3.out' });
+    gsap.from('.hero-sub', { opacity: 0, y: 30, duration: 1, delay: 1.2 });
+    gsap.from('.hero-actions', { opacity: 0, y: 30, duration: 1, delay: 1.5 });
+    gsap.from('.hero-image', { opacity: 0, x: 60, duration: 1.4, delay: 0.8, ease: 'power3.out' });
+    gsap.from('.badge-1', { opacity: 0, x: -40, duration: 1, delay: 1.6 });
+    gsap.from('.badge-2', { opacity: 0, x: 40, duration: 1, delay: 1.8 });
+
+    // Reveal on scroll
+    document.querySelectorAll('.reveal').forEach(el => {
+      gsap.from(el, {
+        scrollTrigger: { trigger: el, start: 'top 88%' },
+        opacity: 0, y: 40, duration: 0.9, ease: 'power2.out'
+      });
+    });
+    document.querySelectorAll('.reveal-left').forEach(el => {
+      gsap.from(el, {
+        scrollTrigger: { trigger: el, start: 'top 85%' },
+        opacity: 0, x: -60, duration: 1, ease: 'power2.out'
+      });
+    });
+    document.querySelectorAll('.reveal-right').forEach(el => {
+      gsap.from(el, {
+        scrollTrigger: { trigger: el, start: 'top 85%' },
+        opacity: 0, x: 60, duration: 1, ease: 'power2.out'
+      });
+    });
+    document.querySelectorAll('.reveal-up').forEach(el => {
+      const delay = parseFloat(el.dataset.delay || 0) / 1000;
+      gsap.from(el, {
+        scrollTrigger: { trigger: el, start: 'top 90%' },
+        opacity: 0, y: 50, duration: 0.9, delay, ease: 'power2.out'
+      });
+    });
+
+    // 3D tilt on service cards
+    document.querySelectorAll('.service-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(800px) rotateX(${-y * 8}deg) rotateY(${x * 8}deg) translateY(-6px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(800px) rotateX(0) rotateY(0) translateY(0)';
+      });
+    });
+
+    // Parallax hero
+    gsap.to('.hero-content', {
+      scrollTrigger: { trigger: '.hero', scrub: true },
+      y: -80
+    });
+
+    // Form submit
+    document.getElementById('ctaForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button');
+      btn.textContent = '✓ Application Received';
+      btn.style.background = 'linear-gradient(135deg, #2a6b4a, #3a8b6a)';
+      btn.disabled = true;
+    });
+
+    // Scroll hint fade
+    gsap.to('.scroll-hint', {
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: '30% top', scrub: true },
+      opacity: 0
+    });
+  </script>
+</body>
+</html>
